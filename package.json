@@ -1,9 +1,9 @@
 {
   "name": "jev-toolkit",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Confidence gating and 1Password key wiring for TypeSafe Jev. Thin by design -- the SDK owns everything else.",
   "type": "module",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "exports": {
     "./gating": "./gating.js",
     "./key": "./key.js"

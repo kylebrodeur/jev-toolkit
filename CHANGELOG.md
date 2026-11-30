@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.2.2
+
+- The `package.json` `license` field is `Apache-2.0`, matching the `LICENSE`
+  file. It had read `MIT`, which contradicted the license the repo ships. No
+  runtime code changed.
+
+## v0.2.1
+
+- Documentation only: the README, quickstart, `llms.txt`, how-to, runbook,
+  `AGENTS.md`, and `CONTRIBUTING.md` no longer describe a private,
+  sponsor-gated module. The README opens with a complete paragraph again.
+
 ## Unreleased
 
 <details>
