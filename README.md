@@ -1,17 +1,16 @@
 # jev-toolkit
 
 Confidence gating and 1Password key resolution for TypeSafe Jev, wired into
-your project end to end: SDK install, key, gating, and smoke. This is a
-A public member of the AI ECP family: the confidence gating and key wiring kit.
-unlock, and the install surface is a git dependency pinned by tag, never a
-free or public download. Start with [docs/quickstart.md](docs/quickstart.md)
-for the numbered setup path.
+your project end to end: SDK install, key, gating, and smoke. It is a public
+member of the AI ECP family, and the install surface is a git dependency
+pinned by tag. Start with [docs/quickstart.md](docs/quickstart.md) for the
+numbered setup path.
 
 ## Install
 
 ```bash
 pnpm add @typesafe-ai/sdk@0.7.0
-pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.0
+pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.1
 ```
 
 Git dependency, pinned by tag. Plain ESM with JSDoc, no build step.
@@ -146,7 +145,7 @@ CI, and install surface. Siblings:
 | API | `POST https://api.typesafe.ai/v1/systemone`; `jev-latest` -> `jev-1.13.0`, `jev-preview` -> `jev-1.14.0` (Box needs 1.14) |
 | Docs | https://docs.typesafe.ai/llms.txt |
 | Node | >= 20 for gating/key; >= 22 for the SDK's image and Box features |
-| Status | Public; consumed as a git dependency. The v0.1.4 tag is healthy; version-sync to the next tag is pending. Checked 2026-10-22. |
+| Status | Public; consumed as a git dependency pinned by tag. Checked 2026-11-30 against the v0.2.1 tag. |
 
 ## Tests
 

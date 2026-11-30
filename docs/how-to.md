@@ -2,7 +2,7 @@
 
 Day-to-day tasks, grouped by task. Setup lives in
 [quickstart.md](quickstart.md); the full command surface and every error
-string live in [RUNBOOK.md](RUNBOOK.md). Checked 2026-10-22.
+string live in [RUNBOOK.md](RUNBOOK.md). Checked 2026-11-30.
 
 ## Route a fan-out response by confidence
 
@@ -66,7 +66,7 @@ the verdict so threshold drift is visible in the decision log.
 ## Upgrade the toolkit dependency
 
 ```bash
-pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.0
+pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.1
 ```
 
 The full tag list is on the repo's release feed. Cut the release you are
@@ -107,5 +107,4 @@ answer routes through `verdict()` like any other; the API may report
 
 Not question design: the global `typesafe-ai` skill owns what to ask, and
 this document does not restate it. Not a client wrapper: builders, retries,
-timeouts, and typed errors come from the SDK. Not a free module: it unlocks
-with the purchase or the tier, and nothing here is a public surface.
+timeouts, and typed errors come from the SDK.

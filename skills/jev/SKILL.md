@@ -26,7 +26,7 @@ missing.
 
 1. **Install.** Node 20 or newer (Node 22+ for image and Box).
    `pnpm add @typesafe-ai/sdk@0.7.0` and
-   `pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.0`.
+   `pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.1`.
    Pin the SDK to an exact version: a bare range has been seen resolving stale
    cached metadata below a declared peer range without any warning.
    For Python, `uv add typesafe-sdk` (0.7.1 on PyPI, verified) -- never bare pip.

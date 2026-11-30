@@ -12,7 +12,7 @@ sequence on 2026-10-22 against the v0.1.4 tag.
 From the project root (create it with `pnpm init` first, `"type": "module"`):
 
 ```bash
-pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.0
+pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.1
 ```
 
 Expected:

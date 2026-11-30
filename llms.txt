@@ -1,7 +1,7 @@
 # jev-toolkit
 
 Confidence gating and 1Password key resolution for TypeSafe Jev, shipped as a
-private, sponsor-gated git dependency: `gating.js` (certainty, verdict,
+public git dependency pinned by tag: `gating.js` (certainty, verdict,
 partition, actionable), `key.js` (loadKey, loadEnv), the smoke and env
 templates, the `jev` wiring skill, and the vendored anti-slop Oxlint plugin.
 
@@ -30,15 +30,11 @@ templates, the `jev` wiring skill, and the vendored anti-slop Oxlint plugin.
 
 ## Family
 
-Part of the AI ECP family: independent, single-purpose repos. The family
-catalog, docs standard, and verification harness live in the private
-`ai-ecp-system` repo, which is not public. This repo is the one OPTIONAL and
-gated member: it ships with the paid Operator Kit, unlocked by purchase or by
-tier, and its install surface is a private git dependency pinned by tag.
+Part of the AI ECP family: independent, single-purpose repos. This repo is a
+public member, and its install surface is a git dependency pinned by tag.
 
 ## Status
 
-Private and sponsor-gated; no npm publish, no public release surfaces, no
-free install. The v0.1.4 tag is healthy as a private git dependency;
-version-sync to the next release is pending (a release task, not a repo
-hygiene task). Checked 2026-10-22.
+Public; no npm publish. Install with
+`pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.1`. Checked 2026-11-30
+against the v0.2.1 tag.

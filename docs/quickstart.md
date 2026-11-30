@@ -2,7 +2,7 @@
 
 The numbered path from nothing to a gated, key-resolved Jev call: install the
 SDK and this toolkit into a real project, wire the key, gate the answers, and
-prove the wiring with a smoke run. Checked 2026-10-22 against the v0.1.4 tag.
+prove the wiring with a smoke run. Checked 2026-11-30 against the v0.2.1 tag.
 
 ## Prerequisites
 
@@ -11,13 +11,6 @@ prove the wiring with a smoke run. Checked 2026-10-22 against the v0.1.4 tag.
 - pnpm. This repo's hooks and lockfile are pnpm (the `packageManager` field).
 - 1Password with the op CLI signed in (`op --version`), only if the key comes
   from a vault rather than the environment.
-
-## The access note
-
-This is a public module. If the `pnpm add` step below fails
-with a Git authentication error, access is not provisioned yet: the unlock
-ships with the purchase or the tier, and access is provisioned to your account
-at that point. No free install or public fallback exists.
 
 ## 1. Create or open your project
 
@@ -30,7 +23,7 @@ pnpm init
 
 ```bash
 pnpm add @typesafe-ai/sdk@0.7.0
-pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.0
+pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.1
 ```
 
 Pin the SDK to an exact version: a bare range has been seen resolving stale
@@ -42,7 +35,7 @@ Expected (versions and hashes vary; the two `+` lines are the assertion):
 ```
 Packages: +2
 + @typesafe-ai/sdk 0.7.0
-+ jev-toolkit github:kylebrodeur/jev-toolkit#v0.2.0
++ jev-toolkit github:kylebrodeur/jev-toolkit#v0.2.1
 ```
 
 ## 3. Add .env.example and ignore the real .env
@@ -123,4 +116,4 @@ string with its fix: [RUNBOOK.md](RUNBOOK.md).
 
 No client wrapper, no question builders, no bundler, no `prepare` script: the
 SDK already owns those, and the design docs record why. Nothing here writes a
-key to a log, and nothing here is a free or public surface.
+key to a log, and nothing here needs an account or a purchase.

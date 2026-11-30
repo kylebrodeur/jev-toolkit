@@ -22,11 +22,11 @@ decision.
 
 ## Access
 
-- This repo is PUBLIC and generic. Its content is a free install. Never render a
-  gate, a purchase step, or anything about the paid product
-  as if they were free, and never add public release surfaces.
+- This repo is PUBLIC and generic. Its content is a free install. Do not add a
+  gate, a purchase step, or any access control, and never add public release
+  surfaces beyond the tag and its GitHub release.
 - Upstream is SOURCE. Do not push, retag, or re-release from a consumer work
-  window. `pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.0` is the install
+  window. `pnpm add -D github:kylebrodeur/jev-toolkit#v0.2.1` is the install
   surface; the tag, not the default branch, is what callers pin.
 - Consumers of this repo consume the public tags. They never receive private
   paths. Do not write a private path into prose.
@@ -61,8 +61,8 @@ decision.
 
 Not a CLI, not a service: there is no `bin`, no `server`, nothing that listens.
 Not a question-design guide; the global `typesafe-ai` skill owns what to ask
-and `skills/jev/` owns only wiring. Not a public repo: no npm publish, no
-public release surfaces, no FUNDING.yml.
+and `skills/jev/` owns only wiring. No npm publish and no FUNDING.yml: it is
+installed as a git dependency pinned by tag.
 
 ## Next doc
 

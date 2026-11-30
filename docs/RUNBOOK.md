@@ -1,7 +1,7 @@
 # RUNBOOK: jev-toolkit
 
 The operator's reference: the full command surface, every error string and
-its fix, and the recovery procedures. Checked 2026-10-22 against the v0.1.4
+its fix, and the recovery procedures. Checked 2026-11-30 against the v0.2.1
 tag.
 
 ## Command surface (complete)
@@ -109,36 +109,23 @@ commit, and release per the release procedure.
 
 The repo is consumed as a git dependency, so a release is: docs and version
 sync, an annotated tag, and the GitHub release object. Nothing is published
-to npm; this is a public repo.
+to npm.
 
-1. In this private system repo, write the source notes FIRST:
-   `docs/release/kits/<slug>/RELEASE-NOTES-<tag>.md`. The GitHub body is
-   generated from them, never inline.
-2. Run the health pass: `pnpm test`, `pnpm lint:self`, the pre-commit path
-   (`pnpm hooks:install` once, then a commit exercises the hook), and the
-   family harness:
-   `python3 tools/verify-system.py --repo jev-toolkit`, run from the
-   private family system repo against this checkout. The harness is
-   maintainer-only; the commands above are the ones CI runs.
-   Require every `jev-toolkit:` line to read PASS.
-3. Bump `package.json` `version` to the tag, no leading `v`, and commit with
+1. Run the health pass: `pnpm test`, `pnpm lint:self`, and the pre-commit
+   path (`pnpm hooks:install` once, then a commit exercises the hook). These
+   are the commands CI runs.
+2. Bump `package.json` `version` to the tag, no leading `v`, and commit with
    the lockfile if dependencies changed.
-4. Tag annotated: `git tag -a vX.Y.Z -m "vX.Y.Z -- <one line>"`, push main
+3. Tag annotated: `git tag -a vX.Y.Z -m "vX.Y.Z -- <one line>"`, push main
    and the tag.
-5. Immediately cut the release:
-   `gh release create vX.Y.Z --notes-file <the source notes file>`. The
-   release notes are the copy a buyer receives; the private prose rules
-   (no private paths, no identifiers, no banned words) apply to that body.
-6. Update the catalog row in the private system repo when the release lands.
-
-The unlock for a buyer is provisioned by access grant; the notes in the
-release object are the record of what changed, not a public announcement.
+4. Immediately cut the release with real notes, so the release page says what
+   changed: `gh release create vX.Y.Z --notes-file <notes file>`.
 
 ## Boundary
 
 No daemon, no server, no `bin`. Not a question-design guide (the global
 `typesafe-ai` skill), not an SDK wrapper (the SDK owns builders, client,
-retries, errors), not a public surface (no npm publish, no FUNDING.yml).
+retries, errors), and not published to npm (no FUNDING.yml either).
 The op-CLI failure path is deliberately not unit tested: it depends on the
 developer's 1Password session; the smoke script covers it against a real
 vault.
